@@ -13,9 +13,9 @@
         "BoardThickness": 1.57,
         "LayerNumber": 2,
         "Name": {
-            "ProjectId": "ppm_demodulator"
+            "ProjectId": "EP_projec"
         },
-        "Owner": "Nikhil Reddy",
+        "Owner": "Nikhil Reddy <nikhilsurireddy.g23@iiits.in>",
         "Size": {
             "X": 60.63,
             "Y": 45.71

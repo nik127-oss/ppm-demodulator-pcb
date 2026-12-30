@@ -71,6 +71,7 @@
 <hole x="-3.81" y="12.7" drill="1.016"/>
 <text x="13.97" y="54.61" size="1.778" layer="25">PPM DEMODULATOR</text>
 <text x="-2.54" y="15.24" size="1.27" layer="25">NIKHIL REDDY</text>
+<text x="-1.27" y="12.7" size="1.27" layer="25">S20230020302</text>
 </plain>
 <libraries>
 <library name="capacitor-wima" urn="urn:adsk.eagle:library:116">

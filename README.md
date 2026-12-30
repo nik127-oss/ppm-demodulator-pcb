@@ -46,7 +46,7 @@ Designed by **Nikhil Reddy**.
 
 ## Files
 
-- `eagle/`: schematic (`ppm_demodulator.sch`) and board (`ppm_demodulator.brd`)
+- `eagle/`: schematic (`EP_projec.sch`) and board (`EP_projec.brd`)
 - `eagle/backups/`: earlier schematic versions saved by EAGLE
 - `CAMOutputs/GerberFiles/`: Gerber files for fabrication
 - `CAMOutputs/DrillFiles/`: drill file
